@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration &amp; HTML5 Elements</title>
+</head>
+<body>
+
+    <table>
+<tr>
+<th>Name</th>
+<th>Roll No</th>
+<th>Department</th>
+</tr>
+<tr>
+<td>Mokshagna</td>
+<td>250200089</td>
+<td>CSE</td>
+</tr>
+<tr>
+<td colspan="3">
+Student Information Complete
+</td>
+</tr>
+</table>
+
+  <header id="page-header">
+    <h1>Student Registration &amp; HTML5 Demo</h1>
+    <p>A structured HTML5 page following semantic layout and best practices.</p>
+  </header>
+
+  <nav id="main-nav">
+    <a href="#registration-section">Registration Form</a> |
+    <a href="#multimedia-section">Multimedia</a> |
+    <a href="#additional-elements">Additional Elements</a>
+  </nav>
+
+  <main>
+    <!-- Section 1: Student Registration Form (with Fieldset, Legend & Validation) -->
+    <section id="registration-section" class="content-section">
+      <h2>Student Registration Form</h2>
+
+      <form action="/register" method="post">
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" placeholder="Enter Name" minlength="2" required>
+          <br><br>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter Email" required>
+          <br><br>
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" placeholder="Enter Password" minlength="6" required>
+          <br><br>
+
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="18" max="60" placeholder="18–60" required>
+          <br><br>
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob">
+          <br><br>
+
+          <p>Select Gender:</p>
+          <label for="gender-male">
+            <input type="radio" id="gender-male" name="gender" value="Male" required>
+            Male
+          </label>
+          <label for="gender-female">
+            <input type="radio" id="gender-female" name="gender" value="Female" required>
+            Female
+          </label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+          <legend>Academic &amp; Technical Details</legend>
+
+          <p>Select Your Class:</p>
+          <label for="class10">
+            <input type="radio" id="class10" name="class" value="Class 10">
+            Class 10
+          </label>
+          <label for="class12">
+            <input type="radio" id="class12" name="class" value="Class 12">
+            Class 12
+          </label>
+          <br><br>
+
+          <p>Select Your Skills:</p>
+          <label for="python">
+            <input type="checkbox" id="python" name="skills" value="Python">
+            Python
+          </label>
+          <label for="html">
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            HTML
+          </label>
+          <label for="java">
+            <input type="checkbox" id="java" name="skills" value="Java">
+            Java
+          </label>
+          <br><br>
+
+          <label for="city">Select City:</label>
+          <select id="city" name="city">
+            <option value="Delhi">Delhi</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Bangalore">Bangalore</option>
+          </select>
+        </fieldset>
+        <br>
+
+        <fieldset>
+          <legend>Feedback</legend>
+          <label for="feedback">Enter Your Feedback:</label><br>
+          <textarea id="feedback" name="feedback" rows="5" cols="40" placeholder="Enter feedback here"></textarea>
+        </fieldset>
+        <br>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+    <hr>
+    <section id="multimedia-section" class="content-section">
+      <h2>Multimedia &amp; Iframe</h2>
+     <iframe
+  width="560"
+  height="315"
+  src="https://youtu.be/Z1F5pw2GwLA?si=WSOi863S7Yw-Dilz"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+      <h3>Audio Player</h3>
+      <audio controls>
+        <source src="c:\Users\moksh\OneDrive\Desktop\mp3_project\FREAKED_OUT.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+
+      <h3>Embedded Webpage</h3>
+      <iframe src="https://youtu.be/Z1F5pw2GwLA?si=WSOi863S7Yw-Dilz" width="600" height="400" title="Example Website" loading="lazy"></iframe>
+    </section>
+
+    <hr>
+    <section id="additional-elements" class="content-section">
+      <h2>Additional HTML5 Elements</h2>
+
+      <article>
+        <h3>HTML5 Overview</h3>
+        <p>HTML is a <mark>markup language</mark> used to structure webpage content.</p>
+      </article>
+      <figure>
+        <img src="computer.jpg" alt="Desktop computer system setup" width="300" height="200">
+        <figcaption>Figure 1: A Computer System</figcaption>
+      </figure>
+
+      <details>
+        <summary>What is HTML?</summary>
+        <p>HTML is a markup language used to structure webpages.</p>
+      </details>
+      <br>
+
+      <label for="course">Course Completion:</label>
+      <progress id="course" value="70" max="100"></progress>
+      <br><br>
+
+      <label for="marks">Student Performance:</label>
+      <meter id="marks" value="85" min="0" max="100"></meter>
+
+      <p>
+        Examination Date:
+        <time datetime="2026-12-15">15 December 2026</time>
+      </p>
+
+
+      <aside>
+        <h4>Related Topics</h4>
+        <p>
+          Learn <a href="https://youtu.be/Z1F5pw2GwLA?si=WSOi863S7Yw-Dilz" target="_blank" rel="noopener noreferrer">CSS and JavaScript on MDN</a> next.
+        </p>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="page-footer">
+    <p>&copy; 2026 Student HTML5 Practical. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+
